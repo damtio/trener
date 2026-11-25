@@ -86,6 +86,7 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 - 7.11 B (rotacja 5): energia 9, ból 0. Rozgrzewka + izometria szyi. Skok na skrzynię 75 cm 4×3, wszystkie czysto, udo ok. Trap-bar 32,5 kg/str 3×5 („gotowe”; sam gryf trap-bara 26,4 kg, razem ~91,4 kg), RIR brak danych. Bułgarski 12,5 kg 2×6/str (zalecane 3×6–8; 2 serie, RIR brak danych). Hip thrust sztanga 70 kg 3×8 wg polecenia, RIR 1–2. Pogo jednonóż 2×10/str, RIR 10 (za łatwo). Nordic 2×3 wg polecenia, udo 0/10. Zmęczenie po: 5–6.
 - 9–15.11: brak zapisanych sesji (A, C, B z planu bez danych).
 - 16–22.11: brak zapisanych sesji.
+- 25.11 C (powrót po przerwie 8–24.11, lżej: 2 serie, RIR 3; jutro BJJ): energia 6 (mało snu), ból 0.
 
 **Następna sesja:** A (pon 23.11, RIR 3) z rzutem piłką ze skrętem na początku; potem C 25.11 z reverse Nordic, potem B 27.11.
 
