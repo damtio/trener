@@ -1,0 +1,74 @@
+{
+  "tytul": "Plan treningowy",
+  "okres": "30.11 – 13.12.2026",
+  "uklad": "BJJ pon · śr · czw  |  siłownia A wt · B pt  |  sob mobility, nd wolne",
+  "tygodnie": [
+    { "nazwa": "Tydzień 1", "zasada": "2 serie · RIR 4", "opis": "rozruch po przeziębieniu, ciężary o krok niżej" },
+    { "nazwa": "Tydzień 2", "zasada": "3 serie · RIR 3", "opis": "pełna objętość, bułgarski wraca" }
+  ],
+  "dni": [
+    { "data": "2026-11-30", "typ": "bjj" },
+    { "data": "2026-12-01", "typ": "A", "cwiczenia": [
+      ["Skok na skrzynię", "3×3", "75 cm"],
+      ["Trap-bar", "2×5", "30 kg/str"],
+      ["Hip thrust", "2×8", "60 kg"],
+      ["Podciąganie neutr.", "2×4–5", "masa ciała"],
+      ["Wiosło z podparciem", "2×8", "18 kg"],
+      ["Pallof", "2×10/str", "guma"]
+    ]},
+    { "data": "2026-12-02", "typ": "bjj" },
+    { "data": "2026-12-03", "typ": "bjj" },
+    { "data": "2026-12-04", "typ": "B", "cwiczenia": [
+      ["Izometria szyi", "2×10 s", "na kierunek"],
+      ["Rzut piłką / plyo pompki", "3×3–5", "piłka 4–6 kg"],
+      ["Skos sztangą", "2×6–8", "35 kg"],
+      ["Dipy", "2×6–8", "masa ciała"],
+      ["Goblet", "2×6–8", "24 kg"],
+      ["RDL hantle", "2×8", "24 kg"],
+      ["Biceps + triceps", "2×10", "12 / 17,5 kg"]
+    ]},
+    { "data": "2026-12-05", "typ": "mobility", "nota": "Mobility D1 (15 min)", "cwiczenia": [
+      ["Wypychanie bioder z siadu", "3×6/str", ""],
+      ["Rotacja tułowia w wykroku", "3×6/str", ""],
+      ["Horse stance good morning", "3×8", ""],
+      ["Lizard walk", "2×6/str", ""]
+    ]},
+    { "data": "2026-12-06", "typ": "wolne", "nota": "Spacer, sen, białko." },
+
+    { "data": "2026-12-07", "typ": "bjj" },
+    { "data": "2026-12-08", "typ": "A", "cwiczenia": [
+      ["Skok w dal", "3×3", "zmierz taśmą"],
+      ["Trap-bar", "3×5", "32,5 kg/str"],
+      ["Bułgarski", "3×8/str", "10 kg"],
+      ["Hip thrust", "3×8", "65 kg"],
+      ["Podciąganie neutr.", "3×4–5", "masa ciała"],
+      ["Wiosło z podparciem", "3×8", "20 kg"],
+      ["Pallof", "2×10/str", "guma"]
+    ]},
+    { "data": "2026-12-09", "typ": "bjj" },
+    { "data": "2026-12-10", "typ": "bjj" },
+    { "data": "2026-12-11", "typ": "B", "cwiczenia": [
+      ["Izometria szyi", "2×10 s", "na kierunek"],
+      ["Rzut piłką / plyo pompki", "4×3–5", "piłka 4–6 kg"],
+      ["Skos sztangą", "3×6–8", "40 kg"],
+      ["Dipy", "3×6–8", "masa ciała"],
+      ["Goblet", "3×6–8", "24 kg"],
+      ["RDL hantle", "2×8", "24–26 kg"],
+      ["Biceps + triceps", "2×10", "12 / 17,5 kg"]
+    ]},
+    { "data": "2026-12-12", "typ": "mobility", "nota": "Mobility D2 (15 min)", "cwiczenia": [
+      ["Sidesplit stretch", "3×45 s", ""],
+      ["90/90 leżąc", "3×8/str", ""],
+      ["Rotacja biodra w podporze", "3×6/str", ""],
+      ["Figura ósemki w podporze", "3×6/str", ""]
+    ]},
+    { "data": "2026-12-13", "typ": "wolne", "nota": "Odpoczynek. Wieczorem nowy plan na 2 tygodnie." }
+  ],
+  "rozgrzewka": "Cardio 4 min · biodra w klęku 8/str · rotacje piersiowe 6/str · pompki łopatkowe 10 · 2–3 serie narastające",
+  "zasady": [
+    "Energia przed < 5 albo zmęczenie po BJJ ≥ 8: zrób 2 serie zamiast 3.",
+    "Ciężar +2,5–5% tylko gdy RIR ≥ 3 na górze zakresu powtórzeń.",
+    "Ból > 3/10: przerwij ćwiczenie i zapisz, gdzie boli.",
+    "Przerwy: moc 2 min · ciężkie 2–3 min · akcesoria 60–90 s."
+  ]
+}

@@ -13,3 +13,4 @@ Z repo korzystają dwaj trenerzy: Claude i Hermes. Obaj czytają i zapisują te 
 - [baza-cwiczen.md](baza-cwiczen.md): nowe ćwiczenia sprawdzone pod BJJ, z dowodami i filmikiem
 - [lifestyle.md](lifestyle.md): żywienie roślinne pod sport, białko, przepisy
 - [plany-historyczne.md](plany-historyczne.md): dawne plany trenerów (1–5, w tym mobility) i maile od trenera
+- [plany/](plany/): plan na 2 tygodnie do druku (PDF na lodówkę), generowany z pliku JSON
