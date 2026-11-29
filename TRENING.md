@@ -30,6 +30,8 @@ Jedną sesję prowadzi jeden trener (Claude albo Hermes), nie obaj naraz.
 
 ## 3. Aktualny plan (od 30.09.2026, rotacja A → B → C)
 
+**Od 30.11.2026:** BJJ wraca (pon, śr, czw), siłownia 2×/tydz.: A dół (wt) i B góra (pt), plan co 2 tygodnie w [plany/](plany/) (JSON + PDF na lodówkę). Rotacja A→B→C poniżej to archiwum sprzed powrotu BJJ i bank ćwiczeń.
+
 Moc na początku sesji. Wejście stopniowe:
 - Rotacja 1 (B, C, A): 2 serie robocze RIR 3, moc 3 serie.
 - Rotacja 2: 3 serie RIR 3. (Od 5.10 w ciężkich już 3 serie, decyzja trenera, bo brak BJJ.)
@@ -54,11 +56,11 @@ Moc na początku sesji. Wejście stopniowe:
 
 Pełny raport: najnowszy plik w [raporty/](raporty/). Niedzielny routine nadpisuje tę sekcję.
 
-**23–29.11.2026 (powrót po ~2 tygodniach bez zapisanych sesji: 3 serie, RIR 3, ciężary bez zmian, pierwsza seria zachowawczo):** pon 23.11 A · wt mobility D1 · śr 25.11 C · czw mobility D2 · pt 27.11 B · sob mobility D3 lub wolne · ndz 29.11 wolne.
+**30.11–6.12.2026 (powrót BJJ; tydzień 1 planu na lodówkę [plany/2026-11-30.pdf](plany/2026-11-30.pdf): 2 serie, RIR 4, ciężary o krok niżej po przerwie):** pon 30.11 BJJ · wt 1.12 A (dół) · śr 2.12 BJJ · czw 3.12 BJJ · pt 4.12 B (góra) · sob 5.12 mobility D1 · ndz 6.12 wolne.
 
-Ciężary na A 23.11: rotacja zewnętrzna z gumą · **rzut piłką ze skrętem 3×5/str** (piłka 4–6 kg, nowe) · plyo pompki 3×4 · hantle skos 20 kg 3×8–10 · podciąganie neutralne 3×5 · dipy masa ciała 3×8 · wiosło 20 kg 3×10 · bokiem 6 kg 2×15. Góra ostatnio 28.10: pierwsza seria każdego ćwiczenia zachowawczo, korekta wg RIR.
-Ciężary na C 25.11: izometria szyi · skok w dal 4×3 (zmierzyć taśmą najlepszy) · goblet 24 kg 3×8 · hantle płasko 20 kg 3×10 · RDL hantle 24 kg 3×8 · biceps 12 kg + triceps wyciąg 17,5 kg 2×10 · Pallof 2×10/str · **reverse Nordic 2×5 w małym zakresie** (pierwszy raz).
-Ciężary na B 27.11: izometria szyi · skrzynia 75 cm 4×3 · trap-bar 32,5 kg/str 3×5 (podać RIR; ≥3 → 35 kg) · bułgarski 12,5 kg 3×6 · hip thrust sztanga 70 kg 3×8 (cel RIR 3) · wznosy łydek jednonóż z hantlem 16 kg 2×12 · Nordic 2×4.
+A 1.12: skrzynia 75 cm 3×3 · trap-bar 30 kg/str 2×5 · hip thrust 60 kg 2×8 · podciąganie neutralne 2×4–5 · wiosło 18 kg 2×8 · Pallof 2×10/str.
+B 4.12: izometria szyi + rotacja zewnętrzna z gumą w rozgrzewce · rzut piłką ze skrętem / plyo pompki 3×3–5 · skos sztangą 35 kg 2×6–8 · dipy 2×6–8 · goblet 24 kg 2×6–8 · RDL hantle 24 kg 2×8 · biceps 12 kg + triceps 17,5 kg 2×10. Zmęczenie po czwartkowym BJJ ≥8 → wszystko po 2 serie, bez skoków.
+Tydzień 2 (7–13.12): 3 serie RIR 3, szczegóły w [plany/2026-11-30.json](plany/2026-11-30.json).
 
 ## 5. Historia sesji
 
@@ -86,9 +88,10 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 - 7.11 B (rotacja 5): energia 9, ból 0. Rozgrzewka + izometria szyi. Skok na skrzynię 75 cm 4×3, wszystkie czysto, udo ok. Trap-bar 32,5 kg/str 3×5 („gotowe”; sam gryf trap-bara 26,4 kg, razem ~91,4 kg), RIR brak danych. Bułgarski 12,5 kg 2×6/str (zalecane 3×6–8; 2 serie, RIR brak danych). Hip thrust sztanga 70 kg 3×8 wg polecenia, RIR 1–2. Pogo jednonóż 2×10/str, RIR 10 (za łatwo). Nordic 2×3 wg polecenia, udo 0/10. Zmęczenie po: 5–6.
 - 9–15.11: brak zapisanych sesji (A, C, B z planu bez danych).
 - 16–22.11: brak zapisanych sesji.
-- 25.11 C (powrót po przerwie 8–24.11, lżej: 2 serie, RIR 3; jutro BJJ): energia 6 (mało snu), ból 0.
+- 25.11 C (powrót po przerwie 8–24.11, lżej: 2 serie, RIR 3; jutro BJJ): energia 6 (mało snu), ból 0. Wyniki ćwiczeń i zmęczenie po: brak danych.
+- 26.11: powrót do BJJ.
 
-**Następna sesja:** A (pon 23.11, RIR 3) z rzutem piłką ze skrętem na początku; potem C 25.11 z reverse Nordic, potem B 27.11.
+**Następna sesja:** A dół (wt 1.12) wg planu na lodówkę, 2 serie RIR 4.
 
 ## 6. Punkty odniesienia (ostatni ciężar i cel na następny raz)
 
@@ -152,6 +155,7 @@ Nowe ćwiczenie = najpierw link tutaj. Analiza dowodów dla nowych: [baza-cwicze
 - 8.11: A 5.11 nieodbyte, więc rotacja 5 rusza od A 9.11 (rzut piłką ze skrętem), C 11.11 (pierwszy reverse Nordic), B 13.11 (rotacja 6: łydki jako wznosy jednonóż 16 kg, Nordic 2×4). Wiosło 20 kg. W tym tygodniu bez nowego ćwiczenia w bazie: dwa poprzednie jeszcze nie weszły.
 - 15.11: tydzień 9–15.11 bez zapisanych sesji, plan przesunięty 1:1 o tydzień (A 16.11, C 18.11, B 20.11), RIR 3 zamiast 2–3, ciężary bez zmian.
 - 22.11: drugi tydzień bez zapisanych sesji; plan przesunięty 1:1 na 23–29.11, ciężary bez zmian (przerwa <4 tyg., siła zachowana). Bez nowych treści w bazie i lifestyle do powrotu.
+- 29.11: powrót BJJ od 26.11 → 2 sesje siłowe/tydz. (A dół wt, B góra pt) wg planu na lodówkę z 28.11; sekcja 4 przepisana pod tydzień 1 tego planu. Reverse Nordic na razie poza planem (nogi pracują na BJJ), wraca przy kolejnym planie, jeśli zmęczenie po BJJ <7.
 - 6.10: wszystko w jednym pliku TRENING.md, wspólnym dla Claude'a i Hermesa.
 
 ## Archiwum: wcześniejszy plan A/B (przed 30.09)

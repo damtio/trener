@@ -69,6 +69,12 @@ Winham i Hutchins (Nutrition Journal 2011) w 3 badaniach podawali dorosłym ok. 
 
 **Wniosek dla Kuby:** strączki to jedno z Twoich głównych źródeł białka, więc warto je jeść codziennie, a nie zrywami. Zacznij od mniejszych porcji, płucz ciecierzycę i fasolę z puszki, suche namaczaj i wylewaj wodę. Czerwona soczewica i tofu zwykle wzdymają najmniej. Brzuch adaptuje się w 2–4 tygodnie regularnego jedzenia.
 
+## Aktualizacja 29.11.2026: alkohol a regeneracja (sezon świąteczny)
+
+Randomizowane badanie krzyżowe (Parr i in., PLoS One 2014): 8 aktywnych mężczyzn po treningu siłowym i interwałach wypiło 1,5 g alkoholu/kg (ok. 12 drinków). Synteza białek mięśniowych spadła o **24%, nawet gdy razem z alkoholem wzięli 25 g białka**, i o 37%, gdy zamiast białka były węglowodany ([Bond University](https://research.bond.edu.au/en/publications/alcohol-ingestion-impairs-maximal-post-exercise-rates-of-myofibri/)). Uczciwie: to mała grupa, jedna sesja i dawka imprezowa, a nie jedno piwo.
+
+**Wniosek dla Kuby:** grudniowe imprezy planuj na dzień wolny albo mobility, nie na wieczór po siłowni czy BJJ. Jeśli pijesz po treningu, najpierw pełny posiłek z 35–45 g białka, potem woda między drinkami. Jedno, dwa piwa to nie problem; problem to „mocny” wieczór w dniu, w którym chcesz, żeby trening coś dał.
+
 ## Przepisy
 
 ### Tofu scramble z ciecierzycą (śniadanie, ~40 g białka, wegańskie)
@@ -142,4 +148,13 @@ Puszka grochu czarne oczko (opłukany), 200 g tofu wędzonego w kostce, 120 g (s
 
 ### Owsianka na ciepło z mlekiem sojowym, odżywką i masłem orzechowym (wegańska, ~38 g białka, 5 min)
 60 g płatków owsianych gotować w 300 ml mleka sojowego, zdjąć z ognia i wmieszać 25 g odżywki sojowej lub grochowej, łyżkę masła orzechowego, banan, cynamon. Na zimne poranki zamiast owsianki na noc.
+
+### Pierogi leniwe z twarogiem i skyrem (na 2 porcje, ~40 g białka/porcja, wegetariańskie)
+500 g twarogu półtłustego, 2 jajka, 120 g mąki (pół na pół pszenna i z ciecierzycy), szczypta soli. Zagnieść, uformować wałki, kroić skośnie, gotować 2 min od wypłynięcia. Podawać ze 150 g skyru z cynamonem i owocami albo na słono z masłem i bułką tartą.
+
+### Bigos wegański z tempehem i grzybami (na 4 porcje, ~30 g białka/porcja)
+1 kg kapusty kiszonej (opłukanej) i 300 g świeżej poszatkowanej dusić z suszonymi grzybami, śliwkami, zielem angielskim i liściem laurowym ok. 1 h. Dodać 400 g tempehu w kostce (podsmażonego z wędzoną papryką i sosem sojowym), puszkę białej fasoli i koncentrat. Na drugi dzień lepszy. Na święta zamiast mięsnego.
+
+### Tosty z hummusem, tofu wędzonym i jajkiem (śniadanie, ~38 g białka, wegetariańskie, 10 min)
+2 kromki chleba żytniego, 60 g hummusu, 100 g tofu wędzonego w plastrach podsmażonego na suchej patelni, 2 jajka sadzone, rukola, chili. Wegańsko: jajka zamień na drugie 100 g tofu.
 
