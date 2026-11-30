@@ -88,7 +88,7 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 - 7.11 B (rotacja 5): energia 9, ból 0. Rozgrzewka + izometria szyi. Skok na skrzynię 75 cm 4×3, wszystkie czysto, udo ok. Trap-bar 32,5 kg/str 3×5 („gotowe”; sam gryf trap-bara 26,4 kg, razem ~91,4 kg), RIR brak danych. Bułgarski 12,5 kg 2×6/str (zalecane 3×6–8; 2 serie, RIR brak danych). Hip thrust sztanga 70 kg 3×8 wg polecenia, RIR 1–2. Pogo jednonóż 2×10/str, RIR 10 (za łatwo). Nordic 2×3 wg polecenia, udo 0/10. Zmęczenie po: 5–6.
 - 9–15.11: brak zapisanych sesji (A, C, B z planu bez danych).
 - 16–22.11: brak zapisanych sesji.
-- 25.11 C (powrót po przerwie 8–24.11, lżej: 2 serie, RIR 3; jutro BJJ): energia 6 (mało snu), ból 0. Wyniki ćwiczeń i zmęczenie po: brak danych.
+- 25.11 C (powrót po przerwie 8–24.11, lżej: 2 serie, RIR 3; jutro BJJ): energia 6 (mało snu), ból 0. Rozgrzewka + izometria szyi. Wszystko wg polecenia na 100% (podane przez Kubę 30.11): skok w dal 3×3 (wynik brak danych), goblet 24 kg 2×8, hantle płasko 20 kg 2 serie (powt. brak danych), RDL hantle 24 kg 2×8, biceps 12 kg + triceps wyciąg 17,5 kg 2×10, Pallof 2×10/str. RIR 5–6 we wszystkim. Zmęczenie po: 4.
 - 26.11: powrót do BJJ.
 
 **Następna sesja:** A dół (wt 1.12) wg planu na lodówkę, 2 serie RIR 4.
@@ -115,8 +115,8 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 | Hip thrust sztanga | 70 kg 3×8, RIR 1–2 (7.11) | 70 kg 3×8 do RIR 3, potem 75 kg |
 | Wznosy łydek | 12 kg 2×12 (2.10) | |
 | Łydki skoczne (pogo) | jednonóż 2×10/str, RIR 10 (7.11) | za łatwe: pogo jednonóż w bok/przód-tył 2×10/str albo wznosy łydek jednonóż z hantlem 16 kg 2×12 |
-| Goblet | 24 kg 2×8, RIR 5, udo 0/10 (3.11) | 24 kg 3×8, RIR ≥3 → 26 kg |
-| RDL | hantle 24 kg, „gotowe”, RIR brak danych (3.11) | 24 kg 3×8 z RIR, potem 26 kg |
+| Goblet | 24 kg 2×8, RIR 5–6 (25.11) | 26 kg |
+| RDL | hantle 24 kg 2×8, RIR 5–6 (25.11) | 26 kg |
 | Biceps hantle | 12 kg 2×8, RIR 3 (20.10) | 12 kg, cel 2×10 |
 | Triceps wyciąg | 17,5 kg 2×8, RIR 3 (20.10) | 17,5 kg, cel 2×10 |
 | Triceps nad głową | 12,5 kg | |
@@ -156,6 +156,7 @@ Nowe ćwiczenie = najpierw link tutaj. Analiza dowodów dla nowych: [baza-cwicze
 - 15.11: tydzień 9–15.11 bez zapisanych sesji, plan przesunięty 1:1 o tydzień (A 16.11, C 18.11, B 20.11), RIR 3 zamiast 2–3, ciężary bez zmian.
 - 22.11: drugi tydzień bez zapisanych sesji; plan przesunięty 1:1 na 23–29.11, ciężary bez zmian (przerwa <4 tyg., siła zachowana). Bez nowych treści w bazie i lifestyle do powrotu.
 - 29.11: powrót BJJ od 26.11 → 2 sesje siłowe/tydz. (A dół wt, B góra pt) wg planu na lodówkę z 28.11; sekcja 4 przepisana pod tydzień 1 tego planu. Reverse Nordic na razie poza planem (nogi pracują na BJJ), wraca przy kolejnym planie, jeśli zmęczenie po BJJ <7.
+- 30.11: C 25.11 wg polecenia, RIR 5–6, zmęczenie 4 → goblet i RDL za lekkie, następnym razem 26 kg.
 - 6.10: wszystko w jednym pliku TRENING.md, wspólnym dla Claude'a i Hermesa.
 
 ## Archiwum: wcześniejszy plan A/B (przed 30.09)
