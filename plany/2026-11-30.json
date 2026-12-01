@@ -9,9 +9,10 @@
   "dni": [
     { "data": "2026-11-30", "typ": "bjj" },
     { "data": "2026-12-01", "typ": "A", "cwiczenia": [
-      ["Skok na skrzynię", "3×3", "75 cm"],
-      ["Trap-bar", "2×5", "30 kg/str"],
-      ["Hip thrust", "2×8", "60 kg"],
+      ["Wall sit (kolano)", "4×30 s", "kąt ~45–60°"],
+      ["TKE z gumą + tibialis", "2×15", "guma"],
+      ["RDL hantle", "2×8", "24 kg"],
+      ["Hip thrust", "2×8", "60 kg, kolano ≤2/10"],
       ["Podciąganie neutr.", "2×4–5", "masa ciała"],
       ["Wiosło z podparciem", "2×8", "18 kg"],
       ["Pallof", "2×10/str", "guma"]
@@ -23,7 +24,7 @@
       ["Rzut piłką / plyo pompki", "3×3–5", "piłka 4–6 kg"],
       ["Skos sztangą", "2×6–8", "35 kg"],
       ["Dipy", "2×6–8", "masa ciała"],
-      ["Goblet", "2×6–8", "24 kg"],
+      ["Goblet (kolano 0/10)", "2×6–8", "24 kg / wall sit"],
       ["RDL hantle", "2×8", "24 kg"],
       ["Biceps + triceps", "2×10", "12 / 17,5 kg"]
     ]},
