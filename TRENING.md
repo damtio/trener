@@ -93,7 +93,7 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 - 16–22.11: brak zapisanych sesji.
 - 25.11 C (powrót po przerwie 8–24.11, lżej: 2 serie, RIR 3; jutro BJJ): energia 6 (mało snu), ból 0. Rozgrzewka + izometria szyi. Wszystko wg polecenia na 100% (podane przez Kubę 30.11): skok w dal 3×3 (wynik brak danych), goblet 24 kg 2×8, hantle płasko 20 kg 2 serie (powt. brak danych), RDL hantle 24 kg 2×8, biceps 12 kg + triceps wyciąg 17,5 kg 2×10, Pallof 2×10/str. RIR 5–6 we wszystkim. Zmęczenie po: 4.
 - 26.11: powrót do BJJ.
-- 1.12 A (wersja bez nóg, prośba Kuby: zero obciążania prawego kolana po BJJ 30.11; 2 serie RIR 4): energia 6 (mało snu), prawe kolano 5/10 (przeciążenie po BJJ; Kuba miał kiedyś operację łąkotki, takie przeciążenie czasem wraca po BJJ), obrzęk/blokada brak danych. Rozgrzewka bez cardio na nogi + rotacja zewnętrzna z gumą.
+- 1.12 A (wersja bez nóg, prośba Kuby: zero obciążania prawego kolana po BJJ 30.11; 2 serie RIR 4): energia 6 (mało snu), prawe kolano 5/10 (przeciążenie po BJJ; Kuba miał kiedyś operację łąkotki, takie przeciążenie czasem wraca po BJJ), obrzęk/blokada brak danych. Rozgrzewka bez cardio na nogi + rotacja zewnętrzna z gumą. Podciąganie neutralne masa ciała 2×4 („gotowe”), RIR brak danych.
 
 **Następna sesja:** B góra (pt 4.12), goblet zależny od kolana.
 
