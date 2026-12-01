@@ -61,7 +61,7 @@ Pełny raport: najnowszy plik w [raporty/](raporty/). Niedzielny routine nadpisu
 **Kolano (1.12):** po BJJ 30.11 boli prawe kolano (wcześniej kolano nie bolało; był tylko ból górnej części prawego uda w październiku). Skala, miejsce, obrzęk i blokada: czekamy na odpowiedź Kuby. Czerwone flagi (obrzęk, blokada/„strzał”, uciekanie kolana, ból >4/10 przy chodzeniu) → fizjo i w tym tygodniu tylko góra.
 A 1.12 (wersja pod kolano, 2 serie RIR 4): rozgrzewka na rowerku zamiast bieżni · izometria czworogłowego wall sit wysoko (kąt ~45–60°) 4×30 s, ból ≤3/10 · terminal knee extension z gumą 2×15 · tibialis raise 2×15 · RDL hantle 24 kg 2×8 (zamiast trap-bara) · hip thrust 60 kg 2×8, tylko jeśli kolano ≤2/10 · podciąganie neutralne 2×4–5 · wiosło 18 kg 2×8 · Pallof stojąc 2×10/str. Skrzynia, trap-bar, bułgarski i głębokie zgięcia kolana dziś wypadają.
 ~~A 1.12: skrzynia 75 cm 3×3 · trap-bar 30 kg/str 2×5 · hip thrust 60 kg 2×8 · podciąganie neutralne 2×4–5 · wiosło 18 kg 2×8 · Pallof 2×10/str.~~
-BJJ śr/czw: przy bólu >2/10 tylko technika i drill, bez sparingów; unikać pozycji z rotacją kolana pod obciążeniem.
+BJJ śr 2.12: odpuścić albo tylko technika bez sparingów (kolano 5/10 w dniu 1.12). Czw 3.12: trening tylko przy kolanie ≤2/10, inaczej technika. Kolano ≥3/10 w piątek albo obrzęk/blokada → fizjo (historia operacji łąkotki).
 B 4.12: izometria szyi + rotacja zewnętrzna z gumą w rozgrzewce · rzut piłką ze skrętem (stojąc, bez skoku) / plyo pompki 3×3–5 · skos sztangą 35 kg 2×6–8 · dipy 2×6–8 · goblet 24 kg 2×6–8 **tylko przy kolanie 0/10, inaczej wall sit 4×30 s + TKE 2×15** · RDL hantle 24 kg 2×8 · biceps 12 kg + triceps 17,5 kg 2×10. Sob 5.12 mobility D1 bez lizard walk, jeśli kolano boli w głębokim zgięciu. Zmęczenie po czwartkowym BJJ ≥8 → wszystko po 2 serie, bez skoków.
 Tydzień 2 (7–13.12): 3 serie RIR 3, szczegóły w [plany/2026-11-30.json](plany/2026-11-30.json).
 
@@ -93,7 +93,7 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 - 16–22.11: brak zapisanych sesji.
 - 25.11 C (powrót po przerwie 8–24.11, lżej: 2 serie, RIR 3; jutro BJJ): energia 6 (mało snu), ból 0. Rozgrzewka + izometria szyi. Wszystko wg polecenia na 100% (podane przez Kubę 30.11): skok w dal 3×3 (wynik brak danych), goblet 24 kg 2×8, hantle płasko 20 kg 2 serie (powt. brak danych), RDL hantle 24 kg 2×8, biceps 12 kg + triceps wyciąg 17,5 kg 2×10, Pallof 2×10/str. RIR 5–6 we wszystkim. Zmęczenie po: 4.
 - 26.11: powrót do BJJ.
-- 1.12 A (wersja bez nóg, prośba Kuby: zero obciążania prawego kolana po BJJ 30.11; 2 serie RIR 4): energia 6 (mało snu), kolano: skala/obrzęk/blokada brak danych. Rozgrzewka bez cardio na nogi + rotacja zewnętrzna z gumą.
+- 1.12 A (wersja bez nóg, prośba Kuby: zero obciążania prawego kolana po BJJ 30.11; 2 serie RIR 4): energia 6 (mało snu), prawe kolano 5/10 (przeciążenie po BJJ; Kuba miał kiedyś operację łąkotki, takie przeciążenie czasem wraca po BJJ), obrzęk/blokada brak danych. Rozgrzewka bez cardio na nogi + rotacja zewnętrzna z gumą.
 
 **Następna sesja:** B góra (pt 4.12), goblet zależny od kolana.
 
@@ -163,7 +163,7 @@ Nowe ćwiczenie = najpierw link tutaj. Analiza dowodów dla nowych: [baza-cwicze
 - 22.11: drugi tydzień bez zapisanych sesji; plan przesunięty 1:1 na 23–29.11, ciężary bez zmian (przerwa <4 tyg., siła zachowana). Bez nowych treści w bazie i lifestyle do powrotu.
 - 29.11: powrót BJJ od 26.11 → 2 sesje siłowe/tydz. (A dół wt, B góra pt) wg planu na lodówkę z 28.11; sekcja 4 przepisana pod tydzień 1 tego planu. Reverse Nordic na razie poza planem (nogi pracują na BJJ), wraca przy kolejnym planie, jeśli zmęczenie po BJJ <7.
 - 30.11: C 25.11 wg polecenia, RIR 5–6, zmęczenie 4 → goblet i RDL za lekkie, następnym razem 26 kg.
-- 1.12: ból prawego kolana po BJJ 30.11 → A 1.12 bez skrzyni, trap-bara i bułgarskiego; trap-bar → RDL hantle 24 kg; doszły izometria czworogłowego (wall sit), TKE z gumą, tibialis raise. Goblet w B 4.12 tylko przy kolanie 0/10. Do potwierdzenia skala i miejsce bólu.
+- 1.12: ból prawego kolana po BJJ 30.11 (5/10; Kuba po operacji łąkotki w przeszłości, prośba: zero obciążania kolana, A bez nóg) → A 1.12 bez skrzyni, trap-bara i bułgarskiego; trap-bar → RDL hantle 24 kg; doszły izometria czworogłowego (wall sit), TKE z gumą, tibialis raise. Goblet w B 4.12 tylko przy kolanie 0/10. Do potwierdzenia skala i miejsce bólu.
 - 6.10: wszystko w jednym pliku TRENING.md, wspólnym dla Claude'a i Hermesa.
 
 ## Archiwum: wcześniejszy plan A/B (przed 30.09)
