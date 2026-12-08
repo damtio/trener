@@ -96,7 +96,9 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 - 1.12 A (wersja bez nóg, prośba Kuby: zero obciążania prawego kolana po BJJ 30.11; 2 serie RIR 4): energia 6 (mało snu), prawe kolano 5/10 (przeciążenie po BJJ; Kuba miał kiedyś operację łąkotki, takie przeciążenie czasem wraca po BJJ), obrzęk/blokada brak danych. Rozgrzewka bez cardio na nogi + rotacja zewnętrzna z gumą. Podciąganie neutralne masa ciała 2×4 („gotowe”), RIR brak danych. Wiosło hantlami leżąc na ławce skośnej 18 kg 2×8 wg polecenia, RIR 3–4. Pallof stojąc 2×10/str wg polecenia. Unoszenie bokiem siedząc 6 kg 2×12–15 wg polecenia. Kolano po sesji nie gorzej niż przed (5/10). Zmęczenie po: 3.
 - 3.12 B (przesunięte z pt 4.12; BJJ 2.12 i 3.12 odwołane przez kolano; tylko góra, 3 serie RIR 3, bo brak BJJ w tygodniu): energia 8, prawe kolano 3/10, bez obrzęku (blokada brak danych), RDL wg Kuby ok. Rozgrzewka + rotacja zewnętrzna z gumą + izometria szyi. Rzut piłką ze skrętem, goblet i wall sit dziś wypadają (kolano). Plyo pompki na ławce (dłonie na ławce ~45 cm) 3×4, dynamicznie, RIR 3, ból brak danych. Hantle skos (zamiast sztangi, prośba Kuby) 20 kg 8, 8 (RIR 0 w 1. i 2.), 6 (RIR 1–2; ciężar 3. serii zakładam 20 kg); za ciężko vs cel RIR 3, następnym razem 20 kg bez podbijania. Dipy masa ciała 3×8 (powt. i bark zakładam), RIR 4. RDL hantle 24 kg 3×8 (powt. zakładam), RIR 3–4, kolano po brak danych. Zalecone fizjo (kolano ≥3/10 trzeci dzień, historia łąkotki).
 
-**Następna sesja:** do ustalenia po 3.12 (A dół zależny od kolana i fizjo).
+- 8.12 A (tydzień 2, ale lżej na prośbę Kuby: tryb „świeżość” przed BJJ śr/czw; 2 serie RIR 3–4, bez skoków, trap-bara i bułgarskiego; BJJ 7.12): energia 7, prawe kolano 2/10, zmęczenie po BJJ 5.
+
+**Następna sesja:** B pt 11.12.
 
 ## 6. Punkty odniesienia (ostatni ciężar i cel na następny raz)
 
