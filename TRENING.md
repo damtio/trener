@@ -97,7 +97,7 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 - 3.12 B (przesunięte z pt 4.12; BJJ 2.12 i 3.12 odwołane przez kolano; tylko góra, 3 serie RIR 3, bo brak BJJ w tygodniu): energia 8, prawe kolano 3/10, bez obrzęku (blokada brak danych), RDL wg Kuby ok. Rozgrzewka + rotacja zewnętrzna z gumą + izometria szyi. Rzut piłką ze skrętem, goblet i wall sit dziś wypadają (kolano). Plyo pompki na ławce (dłonie na ławce ~45 cm) 3×4, dynamicznie, RIR 3, ból brak danych. Hantle skos (zamiast sztangi, prośba Kuby) 20 kg 8, 8 (RIR 0 w 1. i 2.), 6 (RIR 1–2; ciężar 3. serii zakładam 20 kg); za ciężko vs cel RIR 3, następnym razem 20 kg bez podbijania. Dipy masa ciała 3×8 (powt. i bark zakładam), RIR 4. RDL hantle 24 kg 3×8 (powt. zakładam), RIR 3–4, kolano po brak danych. Zalecone fizjo (kolano ≥3/10 trzeci dzień, historia łąkotki).
 
 - 8.12 A (tydzień 2, ale lżej na prośbę Kuby: tryb „świeżość” przed BJJ śr/czw; 2 serie RIR 3–4, bez skoków, trap-bara i bułgarskiego; BJJ 7.12): energia 7, prawe kolano 2/10, zmęczenie po BJJ 5. Cały trening podany naraz (prośba Kuby), wszystko wg polecenia na 100% (potwierdzone 11.12): wall sit wysoko 3×30 s, TKE z gumą 2×15/nogę, RDL hantle 24 kg 2×8, hip thrust sztanga 60 kg 2×8, podciąganie neutralne 2×4–5, wiosło z podparciem 20 kg 2×8/rękę, Pallof stojąc 2×10/str. RIR i zmęczenie po: brak danych. Kolano po sesji i po BJJ 9.12: ok (0/10 wg Kuby, 11.12).
-- 11.12 B (tydzień 2: 3 serie RIR 3; BJJ 10.12 nieodbyte): energia 8, prawe kolano 0/10. Rozgrzewka + rotacja zewnętrzna z gumą + izometria szyi. Rzut piłką ze skrętem (pierwszy raz) piłka 5 kg 3×5/str wg polecenia, RIR 5, kolano brak danych. Hantle skos 20 kg 3×8 („gotowe”, powt. zakładam wg polecenia), RIR 3; 1. seria szła opornie → od następnej sesji seria rozgrzewkowa przed skosem (prośba Kuby).
+- 11.12 B (tydzień 2: 3 serie RIR 3; BJJ 10.12 nieodbyte): energia 8, prawe kolano 0/10. Rozgrzewka + rotacja zewnętrzna z gumą + izometria szyi. Rzut piłką ze skrętem (pierwszy raz) piłka 5 kg 3×5/str wg polecenia, RIR 5, kolano brak danych. Hantle skos 20 kg 3×8 („gotowe”, powt. zakładam wg polecenia), RIR 3; 1. seria szła opornie → od następnej sesji seria rozgrzewkowa przed skosem (prośba Kuby). Dipy masa ciała 3×8 („gotowe”, powt. zakładam), RIR 5, bark brak danych. Kuba woli więcej powtórzeń na klatę.
 
 **Następna sesja:** nowy plan od 14.12.
 
@@ -110,10 +110,10 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 | Plyo pompki / pompki na ławce | 4×5 (10.10) | 4×5, niższa ławka lub podłoga |
 | Pompki | 12+10, RIR 3–4 | |
 | Skos sztanga | 40 kg, 8+7, RIR ~3 | 40 kg |
-| Hantle skos | 20 kg 3×8, RIR 3 (11.12) | najpierw seria rozgrzewkowa 12 kg ×8; potem 20 kg 3×10 albo 22 kg 3×8 |
+| Hantle skos | 20 kg 3×8, RIR 3 (11.12) | seria rozgrzewkowa 12 kg ×8, potem 20 kg 3×10 (Kuba woli więcej powtórzeń) |
 | Hantle płasko | 20 kg 3×8, RIR 3 (20.10) | 20 kg, cel 3×10 |
 | Podciąganie | 5, 4, 4 (28.10) | 3×5 |
-| Dipy | masa ciała 3×8, głęboko, RIR 4, bark 0/10 (28.10) | 3×10 albo +2,5–5 kg, jeśli bark dalej 0/10 |
+| Dipy | masa ciała 3×8, RIR 5 (11.12) | 3×10–12 masa ciała (więcej powtórzeń zamiast obciążenia) |
 | Wiosło z podparciem | 18 kg 3×10, RIR 3–4 (28.10) | 20 kg (2×10 w lżejszym tygodniu, potem 3×10) |
 | Unoszenie bokiem | 6 kg 2×12 (22.10) | 6 kg, cel 2×15, potem 7,5 kg |
 | Trap-bar (gryf 26,4 kg) | 32,5 kg/str 3×5, ~91,4 kg razem (7.11) | 35 kg/str 3×5, jeśli RIR ≥3 |
@@ -168,7 +168,7 @@ Nowe ćwiczenie = najpierw link tutaj. Analiza dowodów dla nowych: [baza-cwicze
 - 29.11: powrót BJJ od 26.11 → 2 sesje siłowe/tydz. (A dół wt, B góra pt) wg planu na lodówkę z 28.11; sekcja 4 przepisana pod tydzień 1 tego planu. Reverse Nordic na razie poza planem (nogi pracują na BJJ), wraca przy kolejnym planie, jeśli zmęczenie po BJJ <7.
 - 30.11: C 25.11 wg polecenia, RIR 5–6, zmęczenie 4 → goblet i RDL za lekkie, następnym razem 26 kg.
 - 1.12: ból prawego kolana po BJJ 30.11 (5/10; Kuba po operacji łąkotki w przeszłości, prośba: zero obciążania kolana, A bez nóg) → A 1.12 bez skrzyni, trap-bara i bułgarskiego; trap-bar → RDL hantle 24 kg; doszły izometria czworogłowego (wall sit), TKE z gumą, tibialis raise. Goblet w B 4.12 tylko przy kolanie 0/10. Do potwierdzenia skala i miejsce bólu.
-- 11.12: przed wyciskaniem hantli na skosie seria rozgrzewkowa ~12 kg ×8 (prośba Kuby: 1. seria szła opornie). Rzut piłką: 6 kg (5 kg RIR 5).
+- 11.12: przed wyciskaniem hantli na skosie seria rozgrzewkowa ~12 kg ×8 (prośba Kuby: 1. seria szła opornie). Rzut piłką: 6 kg (5 kg RIR 5). Klatka (skos, płasko, dipy): Kuba woli więcej powtórzeń, zakres 10–12 zamiast dokładania ciężaru.
 - 6.10: wszystko w jednym pliku TRENING.md, wspólnym dla Claude'a i Hermesa.
 
 ## Archiwum: wcześniejszy plan A/B (przed 30.09)
