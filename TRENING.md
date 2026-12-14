@@ -56,14 +56,12 @@ Moc na początku sesji. Wejście stopniowe:
 
 Pełny raport: najnowszy plik w [raporty/](raporty/). Niedzielny routine nadpisuje tę sekcję.
 
-**30.11–6.12.2026 (powrót BJJ; tydzień 1 planu na lodówkę [plany/2026-11-30.pdf](plany/2026-11-30.pdf): 2 serie, RIR 4, ciężary o krok niżej po przerwie):** pon 30.11 BJJ · wt 1.12 A (dół) · śr 2.12 BJJ · czw 3.12 BJJ · pt 4.12 B (góra) · sob 5.12 mobility D1 · ndz 6.12 wolne.
+**14–27.12.2026 (plan na lodówkę [plany/2026-12-14.pdf](plany/2026-12-14.pdf), dane [plany/2026-12-14.json](plany/2026-12-14.json)):**
+Tydzień 1 (14–20.12, 3 serie RIR 3): pon 14.12 BJJ · wt 15.12 A · śr 16.12 BJJ · czw 17.12 BJJ · pt 18.12 B · sob 19.12 mobility D3 · ndz 20.12 wolne.
+Tydzień 2 świąteczny (21–27.12, 2 serie RIR 4): pon 21.12 BJJ · wt 22.12 A · śr 23.12 BJJ · 24–25.12 wolne · sob 26.12 B · ndz 27.12 wolne, wieczorem nowy plan od 28.12.
 
-**Kolano (1.12):** po BJJ 30.11 boli prawe kolano (wcześniej kolano nie bolało; był tylko ból górnej części prawego uda w październiku). Skala, miejsce, obrzęk i blokada: czekamy na odpowiedź Kuby. Czerwone flagi (obrzęk, blokada/„strzał”, uciekanie kolana, ból >4/10 przy chodzeniu) → fizjo i w tym tygodniu tylko góra.
-A 1.12 (wersja pod kolano, 2 serie RIR 4): rozgrzewka na rowerku zamiast bieżni · izometria czworogłowego wall sit wysoko (kąt ~45–60°) 4×30 s, ból ≤3/10 · terminal knee extension z gumą 2×15 · tibialis raise 2×15 · RDL hantle 24 kg 2×8 (zamiast trap-bara) · hip thrust 60 kg 2×8, tylko jeśli kolano ≤2/10 · podciąganie neutralne 2×4–5 · wiosło 18 kg 2×8 · Pallof stojąc 2×10/str. Skrzynia, trap-bar, bułgarski i głębokie zgięcia kolana dziś wypadają.
-~~A 1.12: skrzynia 75 cm 3×3 · trap-bar 30 kg/str 2×5 · hip thrust 60 kg 2×8 · podciąganie neutralne 2×4–5 · wiosło 18 kg 2×8 · Pallof 2×10/str.~~
-BJJ śr 2.12: odpuścić albo tylko technika bez sparingów (kolano 5/10 w dniu 1.12). Czw 3.12: trening tylko przy kolanie ≤2/10, inaczej technika. Kolano ≥3/10 w piątek albo obrzęk/blokada → fizjo (historia operacji łąkotki).
-B 4.12: izometria szyi + rotacja zewnętrzna z gumą w rozgrzewce · rzut piłką ze skrętem (stojąc, bez skoku) / plyo pompki 3×3–5 · skos sztangą 35 kg 2×6–8 · dipy 2×6–8 · goblet 24 kg 2×6–8 **tylko przy kolanie 0/10, inaczej wall sit 4×30 s + TKE 2×15** · RDL hantle 24 kg 2×8 · biceps 12 kg + triceps 17,5 kg 2×10. Sob 5.12 mobility D1 bez lizard walk, jeśli kolano boli w głębokim zgięciu. Zmęczenie po czwartkowym BJJ ≥8 → wszystko po 2 serie, bez skoków.
-Tydzień 2 (7–13.12): 3 serie RIR 3, szczegóły w [plany/2026-11-30.json](plany/2026-11-30.json).
+**Korekta na wt 15.12 (14.12):** w niedzielę 13.12 była dodatkowa siłownia (przysiad przedni, RDL 60 kg, podciąganie, wiosło), w poniedziałek 14.12 BJJ, więc A 15.12 lżej: **2 serie, RIR 3–4** zamiast 3 serii RIR 3. Skrzynia 61 cm 2×3 · trap-bar 30 kg/str 2×5 · **bułgarski 10 kg 2×8/str tylko przy kolanie 0/10**, inaczej wall sit 3×30 s + TKE 2×15 · hip thrust 70 kg 2×8 · podciąganie 2×5 · wiosło 20 kg 2×10 · Pallof 2×10/str. Kolano ≥3/10 przed sesją → bez skrzyni, trap-bara i bułgarskiego (zasada z PDF).
+B pt 18.12 bez zmian wg PDF: rzut piłką 6 kg 3×5/str · hantle skos rozgrzewka 12 kg ×8, potem 20 kg 3×10 · dipy 3×10–12 · goblet 26 kg 3×8 (kolano 0/10) · RDL hantle 26 kg 3×8 · biceps 12 kg + triceps 20 kg 2×10.
 
 ## 5. Historia sesji
 
@@ -98,8 +96,10 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 
 - 8.12 A (tydzień 2, ale lżej na prośbę Kuby: tryb „świeżość” przed BJJ śr/czw; 2 serie RIR 3–4, bez skoków, trap-bara i bułgarskiego; BJJ 7.12): energia 7, prawe kolano 2/10, zmęczenie po BJJ 5. Cały trening podany naraz (prośba Kuby), wszystko wg polecenia na 100% (potwierdzone 11.12): wall sit wysoko 3×30 s, TKE z gumą 2×15/nogę, RDL hantle 24 kg 2×8, hip thrust sztanga 60 kg 2×8, podciąganie neutralne 2×4–5, wiosło z podparciem 20 kg 2×8/rękę, Pallof stojąc 2×10/str. RIR i zmęczenie po: brak danych. Kolano po sesji i po BJJ 9.12: ok (0/10 wg Kuby, 11.12).
 - 11.12 B (tydzień 2: 3 serie RIR 3; BJJ 10.12 nieodbyte): energia 8, prawe kolano 0/10. Rozgrzewka + rotacja zewnętrzna z gumą + izometria szyi. Rzut piłką ze skrętem (pierwszy raz) piłka 5 kg 3×5/str wg polecenia, RIR 5, kolano brak danych. Hantle skos 20 kg 3×8 („gotowe”, powt. zakładam wg polecenia), RIR 3; 1. seria szła opornie → od następnej sesji seria rozgrzewkowa przed skosem (prośba Kuby). Dipy masa ciała 3×8 (potwierdzone), RIR 5, bark brak danych. Kuba woli więcej powtórzeń na klatę. Goblet 24 kg 3×8 („gotowe”, pierwszy przysiad od kolana), RIR 5, kolano brak danych (bez zgłoszonego bólu). RDL hantle 26 kg 2×8 („gotowe”), RIR 4. Biceps hantle 12 kg 10, 8 (RIR brak danych; w 2. serii zabrakło). Triceps wyciąg 17,5 kg 2×10, RIR 5 (czytam „Koleinrir 5” jako RIR 5 w tricepsie). Zmęczenie po: 7.
+- 13.12 siłownia (niedziela, dodatkowa, poza planem; prowadzona w innym czacie, przepisana ze screenshotu 14.12): kolano 0/10, energia brak danych. Przysiad przedni sztanga 40 kg 4×5, RIR 5. Podciąganie masa ciała 4×5, RIR 3. Hantle skos 20 kg 3 serie (powt. i RIR brak danych). Wiosło hantlą 22 kg 3×10, RIR brak danych. RDL sztanga 60 kg 3×8, RIR 5. Pallof zrobiony. Copenhagen pominięty. Zmęczenie po: brak danych.
+- 14.12 BJJ (zmęczenie po: brak danych).
 
-**Następna sesja:** nowy plan od 14.12.
+**Następna sesja:** A wt 15.12, 2 serie RIR 3–4 (sekcja 4).
 
 ## 6. Punkty odniesienia (ostatni ciężar i cel na następny raz)
 
@@ -112,9 +112,9 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 | Skos sztanga | 40 kg, 8+7, RIR ~3 | 40 kg |
 | Hantle skos | 20 kg 3×8, RIR 3 (11.12) | seria rozgrzewkowa 12 kg ×8, potem 20 kg 3×10 (Kuba woli więcej powtórzeń) |
 | Hantle płasko | 20 kg 3×8, RIR 3 (20.10) | 20 kg, cel 3×10 |
-| Podciąganie | 5, 4, 4 (28.10) | 3×5 |
+| Podciąganie | masa ciała 4×5, RIR 3 (13.12) | 3×5 |
 | Dipy | masa ciała 3×8, RIR 5 (11.12) | 3×10–12 masa ciała (więcej powtórzeń zamiast obciążenia) |
-| Wiosło z podparciem | 18 kg 3×10, RIR 3–4 (28.10) | 20 kg (2×10 w lżejszym tygodniu, potem 3×10) |
+| Wiosło z podparciem | 22 kg 3×10 (13.12; RIR brak danych) | wg planu 20 kg 3×10; 22 kg, jeśli RIR ≥3 |
 | Unoszenie bokiem | 6 kg 2×12 (22.10) | 6 kg, cel 2×15, potem 7,5 kg |
 | Trap-bar (gryf 26,4 kg) | 32,5 kg/str 3×5, ~91,4 kg razem (7.11) | 35 kg/str 3×5, jeśli RIR ≥3 |
 | Martwy klasyczny | 75 kg 2×5, RIR 5 (1.11) | 80 kg 3×5 |
@@ -124,7 +124,8 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 | Wznosy łydek | 12 kg 2×12 (2.10) | |
 | Łydki skoczne (pogo) | jednonóż 2×10/str, RIR 10 (7.11) | za łatwe: pogo jednonóż w bok/przód-tył 2×10/str albo wznosy łydek jednonóż z hantlem 16 kg 2×12 |
 | Goblet | 24 kg 3×8, RIR 5 (11.12, po kolanie) | 26 kg 3×8, jeśli kolano dalej 0/10 |
-| RDL | hantle 26 kg 2×8, RIR 4 (11.12) | 26 kg 3×8, potem 28 kg |
+| Przysiad przedni sztanga | 40 kg 4×5, RIR 5 (13.12) | 45 kg 4×5, jeśli kolano 0/10 |
+| RDL | hantle 26 kg 2×8, RIR 4 (11.12); sztanga 60 kg 3×8, RIR 5 (13.12) | hantle 26 kg 3×8, potem 28 kg; sztanga 65 kg |
 | Biceps hantle | 12 kg 10, 8 (11.12) | 12 kg, cel 2×10 |
 | Triceps wyciąg | 17,5 kg 2×10, RIR 5 (11.12) | 20 kg 2×10 |
 | Triceps nad głową | 12,5 kg | |
@@ -169,6 +170,9 @@ Nowe ćwiczenie = najpierw link tutaj. Analiza dowodów dla nowych: [baza-cwicze
 - 30.11: C 25.11 wg polecenia, RIR 5–6, zmęczenie 4 → goblet i RDL za lekkie, następnym razem 26 kg.
 - 1.12: ból prawego kolana po BJJ 30.11 (5/10; Kuba po operacji łąkotki w przeszłości, prośba: zero obciążania kolana, A bez nóg) → A 1.12 bez skrzyni, trap-bara i bułgarskiego; trap-bar → RDL hantle 24 kg; doszły izometria czworogłowego (wall sit), TKE z gumą, tibialis raise. Goblet w B 4.12 tylko przy kolanie 0/10. Do potwierdzenia skala i miejsce bólu.
 - 11.12: przed wyciskaniem hantli na skosie seria rozgrzewkowa ~12 kg ×8 (prośba Kuby: 1. seria szła opornie). Rzut piłką: 6 kg (5 kg RIR 5). Klatka (skos, płasko, dipy): Kuba woli więcej powtórzeń, zakres 10–12 zamiast dokładania ciężaru.
+- 6.12: tydzień 7–13.12 z nogami zachowawczo (A 8.12 bez skrzyni, trap-bara i bułgarskiego), wiosło 20 kg. Raport [raporty/2026-12-06.md](raporty/2026-12-06.md).
+- 13.12: nowy plan na lodówkę 14–27.12 ([plany/2026-12-14.pdf](plany/2026-12-14.pdf)): nogi wracają (skrzynia 61 cm, trap-bar 30 kg/str, bułgarski 10 kg), goblet 26 kg, RDL 26 kg 3×8, piłka 6 kg, triceps 20 kg, dipy 3×10–12, skos 3×10 z serią rozgrzewkową. Tydzień 2 świąteczny: 2 serie RIR 4, B w sobotę 26.12. Raport [raporty/2026-12-13.md](raporty/2026-12-13.md).
+- 14.12: po dodatkowej siłowni 13.12 i BJJ 14.12 A 15.12 lżej: 2 serie RIR 3–4, bułgarski tylko przy kolanie 0/10. Przysiad przedni sztangą wraca do punktów odniesienia (40 kg 4×5 RIR 5).
 - 6.10: wszystko w jednym pliku TRENING.md, wspólnym dla Claude'a i Hermesa.
 
 ## Archiwum: wcześniejszy plan A/B (przed 30.09)

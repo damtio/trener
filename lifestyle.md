@@ -75,6 +75,14 @@ Randomizowane badanie krzyżowe (Parr i in., PLoS One 2014): 8 aktywnych mężcz
 
 **Wniosek dla Kuby:** grudniowe imprezy planuj na dzień wolny albo mobility, nie na wieczór po siłowni czy BJJ. Jeśli pijesz po treningu, najpierw pełny posiłek z 35–45 g białka, potem woda między drinkami. Jedno, dwa piwa to nie problem; problem to „mocny” wieczór w dniu, w którym chcesz, żeby trening coś dał.
 
+## Aktualizacja 6.12.2026: kolagen na stawy
+
+Słynne badanie z 2017 r. (żelatyna + witamina C przed skakaniem) to 8 osób i marker syntezy kolagenu, który odzwierciedla głównie kości, nie ścięgna ani łąkotkę. Do tego żelatyna jest zwierzęca. Wniosek: nie kupować. Na stawy lepiej działa dobrze dobrane obciążenie z planu, białko w normie i witamina C z jedzenia.
+
+## Aktualizacja 13.12.2026: białko przed snem
+
+Snijders i in. 2015: 27,5 g białka co wieczór przez 12 tygodni treningu dało więcej siły i masy mięśniowej niż placebo, ale grupa z białkiem jadła też więcej białka w ciągu doby. Efekt wynika głównie z wyższej dziennej podaży, nie z pory. Wniosek: wieczorny posiłek białkowy to wygodny sposób na dobicie normy, szczególnie po wieczornym BJJ.
+
 ## Przepisy
 
 ### Tofu scramble z ciecierzycą (śniadanie, ~40 g białka, wegańskie)
@@ -158,3 +166,14 @@ Puszka grochu czarne oczko (opłukany), 200 g tofu wędzonego w kostce, 120 g (s
 ### Tosty z hummusem, tofu wędzonym i jajkiem (śniadanie, ~38 g białka, wegetariańskie, 10 min)
 2 kromki chleba żytniego, 60 g hummusu, 100 g tofu wędzonego w plastrach podsmażonego na suchej patelni, 2 jajka sadzone, rukola, chili. Wegańsko: jajka zamień na drugie 100 g tofu.
 
+### Curry z soczewicą, tofu i papryką (na 3 porcje, ~38 g białka/porcja, wegańskie)
+200 g czerwonej soczewicy, 400 g tofu twardego w kostce (podsmażonego), 2 papryki, cebula, czosnek, imbir, pasta curry, puszka pomidorów i puszka mleka kokosowego light. Dusić 20 min, podawać z ryżem.
+
+### Kanapki z pastą z białej fasoli i tempehem (wegańskie, ~35 g białka, 10 min)
+Puszka białej fasoli zmiksowana z czosnkiem, cytryną i oliwą. Na 2 kromki chleba żytniego, na wierzch 100 g tempehu w plastrach podsmażonego z sosem sojowym, ogórek kiszony, rukola.
+
+### Wieczorny twaróg z masłem orzechowym i kakao (wegetariański, ~35 g białka, 3 min)
+250 g twarogu chudego albo skyru wymieszać z łyżką masła orzechowego, łyżeczką kakao i odrobiną miodu. Na wieczór po BJJ.
+
+### Pierniczkowa owsianka białkowa (wegańska, ~36 g białka, 5 min)
+60 g płatków owsianych gotować w 300 ml mleka sojowego z przyprawą do piernika, zdjąć z ognia i wmieszać 25 g odżywki sojowej lub grochowej. Na wierzch łyżka masła orzechowego i pokrojone jabłko.

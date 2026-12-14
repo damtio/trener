@@ -1,0 +1,68 @@
+{
+  "tytul": "Plan treningowy",
+  "okres": "14 – 27.12.2026",
+  "uklad": "BJJ pon · śr · czw  |  siłownia A wt · B pt  |  święta: lżej",
+  "tygodnie": [
+    { "nazwa": "Tydzień 1", "zasada": "3 serie · RIR 3", "opis": "nogi wracają: niska skrzynia, trap-bar i bułgarski lżej" },
+    { "nazwa": "Tydzień 2", "zasada": "2 serie · RIR 4", "opis": "lżejszy tydzień + święta, B w sobotę" }
+  ],
+  "dni": [
+    { "data": "2026-12-14", "typ": "bjj", "nota": "Mata. Po treningu 5 min rozciągania bioder i pleców." },
+    { "data": "2026-12-15", "typ": "A", "cwiczenia": [
+      ["Skok na skrzynię", "3×3", "61 cm"],
+      ["Trap-bar", "3×5", "30 kg/str"],
+      ["Bułgarski", "3×8/str", "10 kg"],
+      ["Hip thrust", "3×8", "70 kg"],
+      ["Podciąganie neutr.", "3×5", "masa ciała"],
+      ["Wiosło z podparciem", "3×10", "20 kg"],
+      ["Pallof", "2×10/str", "guma"]
+    ]},
+    { "data": "2026-12-16", "typ": "bjj", "nota": "Mata. Po treningu 5 min rozciągania bioder i pleców." },
+    { "data": "2026-12-17", "typ": "bjj", "nota": "Mata. Po treningu 5 min rozciągania bioder i pleców." },
+    { "data": "2026-12-18", "typ": "B", "cwiczenia": [
+      ["Izometria szyi + guma bark", "2×10 s / 2×15", "rozgrzewka"],
+      ["Rzut piłką ze skrętem", "3×5/str", "6 kg"],
+      ["Hantle skos", "3×10", "12 kg ×8, potem 20 kg"],
+      ["Dipy", "3×10–12", "masa ciała"],
+      ["Goblet", "3×8", "26 kg"],
+      ["RDL hantle", "3×8", "26 kg"],
+      ["Biceps + triceps", "2×10", "12 / 20 kg"]
+    ]},
+    { "data": "2026-12-19", "typ": "mobility", "nota": "Mobility D3 (15 min)", "cwiczenia": [
+      ["Żółw → wyprost", "3×8", ""],
+      ["Mostki zapaśnicze", "3×6/str", ""],
+      ["Nakrywanie nogami z rotacją", "2×30 s", ""],
+      ["Wypychanie biodra, noga na boxie", "2×8/str", ""]
+    ]},
+    { "data": "2026-12-20", "typ": "wolne", "nota": "Spacer, sen, białko." },
+
+    { "data": "2026-12-21", "typ": "bjj", "nota": "Mata. Po treningu 5 min rozciągania bioder i pleców." },
+    { "data": "2026-12-22", "typ": "A", "cwiczenia": [
+      ["Skok w dal", "3×3", "zmierz taśmą"],
+      ["Trap-bar", "2×5", "30 kg/str"],
+      ["Bułgarski", "2×8/str", "10 kg"],
+      ["Hip thrust", "2×8", "70 kg"],
+      ["Podciąganie neutr.", "2×5", "masa ciała"],
+      ["Wiosło z podparciem", "2×10", "20 kg"]
+    ]},
+    { "data": "2026-12-23", "typ": "bjj", "nota": "Mata. Po treningu 5 min rozciągania bioder i pleców." },
+    { "data": "2026-12-24", "typ": "wolne", "nota": "Wigilia. Spacer po kolacji." },
+    { "data": "2026-12-25", "typ": "wolne", "nota": "Święta. Odpoczynek." },
+    { "data": "2026-12-26", "typ": "B", "cwiczenia": [
+      ["Rzut piłką ze skrętem", "3×5/str", "6 kg"],
+      ["Hantle skos", "2×10", "20 kg"],
+      ["Dipy", "2×10", "masa ciała"],
+      ["Goblet", "2×8", "24 kg"],
+      ["RDL hantle", "2×8", "26 kg"],
+      ["Biceps + triceps", "2×10", "12 / 17,5 kg"]
+    ]},
+    { "data": "2026-12-27", "typ": "wolne", "nota": "Odpoczynek. Wieczorem nowy plan od 28.12." }
+  ],
+  "rozgrzewka": "Rowerek 4 min · biodra w klęku 8/str · rotacje piersiowe 6/str · pompki łopatkowe 10 · 2–3 serie narastające",
+  "zasady": [
+    "Przed sesją kolano 0–10: ≥3 → bez skoków, trap-bara i bułgarskiego.",
+    "Energia < 5 albo zmęczenie po BJJ ≥ 8: zrób 2 serie zamiast 3.",
+    "Ciężar +2,5–5% tylko gdy RIR ≥ 3 na górze zakresu powtórzeń.",
+    "Przerwy: moc 2 min · ciężkie 2–3 min · akcesoria 60–90 s."
+  ]
+}
