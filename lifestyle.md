@@ -83,6 +83,12 @@ Słynne badanie z 2017 r. (żelatyna + witamina C przed skakaniem) to 8 osób i 
 
 Snijders i in. 2015: 27,5 g białka co wieczór przez 12 tygodni treningu dało więcej siły i masy mięśniowej niż placebo, ale grupa z białkiem jadła też więcej białka w ciągu doby. Efekt wynika głównie z wyższej dziennej podaży, nie z pory. Wniosek: wieczorny posiłek białkowy to wygodny sposób na dobicie normy, szczególnie po wieczornym BJJ.
 
+## Aktualizacja 20.12.2026: sok z buraka (azotany) a moc
+
+Przegląd parasolowy w Sports Medicine (Poon i in. 2025: 20 metaanaliz, 180 badań, 2 672 osoby, [PDF](https://ira.lib.polyu.edu.hk/bitstream/10397/117911/1/s40279-025-02194-6.pdf)): azotany z diety lekko podnoszą moc szczytową (SMD 0,25) i wyraźniej wytrzymałość mięśniową (SMD 0,48), ale **nie dają siły maksymalnej** (SMD 0,05). W wysiłku interwałowym efektu mocy nie widać. Lepiej działa podawanie przez kilka dni (≥3) niż jednorazowe, dawka od ok. 6 mmol dziennie (≈370 mg azotanów, czyli shot 70 ml koncentratu albo ok. 0,5 l zwykłego soku). Jakość większości metaanaliz niska, a bardzo wytrenowani zyskują mniej. Płyn do płukania ust z antyseptykiem blokuje przemianę azotanów przez bakterie w ustach ([Govoni i in. 2008](https://pubmed.ncbi.nlm.nih.gov/18793740/)).
+
+**Wniosek dla Kuby:** nie suplement na siłę, raczej ciekawostka pod długie rundy na macie. Najtaniej przez jedzenie: burak, rukola, szpinak, seler naciowy kilka razy w tygodniu. Jeśli chcesz sprawdzić shot, bierz go 2–3 h przed BJJ przez kilka dni z rzędu i nie płucz wtedy ust antyseptykiem.
+
 ## Przepisy
 
 ### Tofu scramble z ciecierzycą (śniadanie, ~40 g białka, wegańskie)
@@ -177,3 +183,10 @@ Puszka białej fasoli zmiksowana z czosnkiem, cytryną i oliwą. Na 2 kromki chl
 
 ### Pierniczkowa owsianka białkowa (wegańska, ~36 g białka, 5 min)
 60 g płatków owsianych gotować w 300 ml mleka sojowego z przyprawą do piernika, zdjąć z ognia i wmieszać 25 g odżywki sojowej lub grochowej. Na wierzch łyżka masła orzechowego i pokrojone jabłko.
+
+### Sałatka z pieczonym burakiem, rukolą, soczewicą i tofu wędzonym (wegańska, ~38 g białka, 15 min z gotowym burakiem)
+2 pieczone (albo gotowe próżniowe) buraki w kostce, 150 g ugotowanej zielonej soczewicy, 150 g tofu wędzonego podsmażonego w kostce, 2 garście rukoli, łyżka pestek dyni. Sos: oliwa, ocet balsamiczny, musztarda, łyżeczka syropu klonowego. Dużo azotanów z buraka i rukoli.
+
+### Barszcz czerwony z białą fasolą i tofu (na 2 porcje, ~32 g białka/porcja z kromką chleba z hummusem, wegański)
+1 l barszczu (domowego albo z dobrego zakwasu), puszka białej fasoli (odsączona), 300 g tofu naturalnego w kostce podsmażonego z majerankiem i czosnkiem, koperek. Do tego kromka żytniego z hummusem. Wersja na Wigilię, która nie kończy się na 10 g białka.
+
