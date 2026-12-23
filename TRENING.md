@@ -98,7 +98,7 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 - 14.12 BJJ (zmęczenie po: brak danych).
 - 15.12 A i 18.12 B: brak zapisanych wyników (stan na 20.12).
 - 14–20.12: tylko 3× BJJ, bez siłowni (wg Kuby 23.12). A 22.12 nieodbyte.
-- 23.12 A (śr, przesunięte z wt 22.12; po ~10 dniach bez siłowni; prośba Kuby: normalnie, nie bardzo lekko → 2–3 serie RIR 3): energia 9, prawe kolano 0/10. Cały trening podany naraz (prośba Kuby). Rozgrzewka. Skok w dal z miejsca 3×3, najlepszy ~210 cm (po ~10 dniach bez siłowni; vs ~220 cm 5.10), kolano brak danych. Trap-bar 30 kg/str 3×5 („gotowy”), RIR 5. Reszta wg polecenia („wszystko gotowe”), RIR ~3–4: bułgarski 3×8/noga (ciężar zakładam 10 kg na rękę), hip thrust sztanga 70 kg 3×8, podciąganie neutralne 3×5, wiosło z podparciem 20 kg 3×10/rękę, Pallof 2×10/str. Test zwisu na drążku: 70 s (pierwszy pomiar). Kolano po sesji brak danych. Zmęczenie po: 6.
+- 23.12 A (śr, przesunięte z wt 22.12; po ~10 dniach bez siłowni; prośba Kuby: normalnie, nie bardzo lekko → 2–3 serie RIR 3): energia 9, prawe kolano 0/10. Cały trening podany naraz (prośba Kuby). Rozgrzewka. Skok w dal z miejsca 3×3, najlepszy ~210 cm (po ~10 dniach bez siłowni; vs ~220 cm 5.10), kolano brak danych. Trap-bar 30 kg/str 3×5 („gotowy”), RIR 5. Reszta wg polecenia („wszystko gotowe”), RIR ~3–4: bułgarski 10 kg 3×8/noga (lewa noga RIR 1–2, prawa ~3–4; asymetria), hip thrust sztanga 70 kg 3×8, podciąganie neutralne 3×5, wiosło z podparciem 20 kg 3×10/rękę, Pallof 2×10/str. Test zwisu na drążku: 70 s (pierwszy pomiar). Kolano po sesji ok (0/10 wg Kuby). Zmęczenie po: 6.
 
 **Następna sesja:** B sob 26.12 (sekcja 4).
 
@@ -119,7 +119,7 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 | Unoszenie bokiem | 6 kg 2×12 (22.10) | 6 kg, cel 2×15, potem 7,5 kg |
 | Trap-bar (gryf 26,4 kg) | 32,5 kg/str 3×5, ~91,4 kg razem (7.11) | 35 kg/str 3×5 (30 kg/str 3×5 RIR 5 23.12 → za lekko) |
 | Martwy klasyczny | 75 kg 2×5, RIR 5 (1.11) | 80 kg 3×5 |
-| Bułgarski | 10 kg 3×8/str, RIR 3–4 (23.12; ciężar zakładam); 12,5 kg 2×6/str (7.11) | 12 kg 3×8 |
+| Bułgarski | 10 kg 3×8/str, lewa RIR 1–2, prawa 3–4 (23.12); 12,5 kg 2×6/str (7.11) | 10 kg 3×8, zaczynaj od lewej; podbić dopiero przy lewej RIR ≥3 |
 | Hip thrust Glute Drive | 25 kg/str 3×8, RIR 5 (15.10) | 30 kg/str |
 | Hip thrust sztanga | 70 kg 3×8, RIR 3–4 (23.12) | 75 kg 3×8 |
 | Wznosy łydek | 12 kg 2×12 (2.10) | |
@@ -178,7 +178,7 @@ Nowe ćwiczenie = najpierw link tutaj. Analiza dowodów dla nowych: [baza-cwicze
 - 13.12: nowy plan na lodówkę 14–27.12 ([plany/2026-12-14.pdf](plany/2026-12-14.pdf)): nogi wracają (skrzynia 61 cm, trap-bar 30 kg/str, bułgarski 10 kg), goblet 26 kg, RDL 26 kg 3×8, piłka 6 kg, triceps 20 kg, dipy 3×10–12, skos 3×10 z serią rozgrzewkową. Tydzień 2 świąteczny: 2 serie RIR 4, B w sobotę 26.12. Raport [raporty/2026-12-13.md](raporty/2026-12-13.md).
 - 14.12: po dodatkowej siłowni 13.12 i BJJ 14.12 A 15.12 lżej: 2 serie RIR 3–4, bułgarski tylko przy kolanie 0/10. Przysiad przedni sztangą wraca do punktów odniesienia (40 kg 4×5 RIR 5).
 - 20.12: tydzień 21–27.12 wg PDF (2 serie RIR 4, B w sobotę 26.12). Brak wyników z 15.12 i 18.12, więc ciężary bez zmian. Doszedł test zwisu na drążku na koniec A 22.12 (punkt startowy pod chwyt w BJJ). Raport [raporty/2026-12-20.md](raporty/2026-12-20.md).
-- 23.12: A po 10 dniach bez siłowni, 3 serie, RIR 3–5 → do planu od 28.12: trap-bar 35 kg/str, hip thrust 75 kg, bułgarski 12 kg, wiosło 22 kg. Skok w dal ~210 cm, zwis 70 s (punkt startowy).
+- 23.12: A po 10 dniach bez siłowni, 3 serie, RIR 3–5 → do planu od 28.12: trap-bar 35 kg/str, hip thrust 75 kg, wiosło 22 kg; bułgarski zostaje 10 kg (prośba Kuby: lewa noga RIR 1–2), seria zaczyna się od lewej. Skok w dal ~210 cm, zwis 70 s (punkt startowy).
 - 6.10: wszystko w jednym pliku TRENING.md, wspólnym dla Claude'a i Hermesa.
 
 ## Archiwum: wcześniejszy plan A/B (przed 30.09)
