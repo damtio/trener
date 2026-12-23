@@ -98,7 +98,7 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 - 14.12 BJJ (zmęczenie po: brak danych).
 - 15.12 A i 18.12 B: brak zapisanych wyników (stan na 20.12).
 - 14–20.12: tylko 3× BJJ, bez siłowni (wg Kuby 23.12). A 22.12 nieodbyte.
-- 23.12 A (śr, przesunięte z wt 22.12; po ~10 dniach bez siłowni; prośba Kuby: normalnie, nie bardzo lekko → 2–3 serie RIR 3): energia 9, prawe kolano 0/10. Cały trening podany naraz (prośba Kuby). Rozgrzewka. Skok w dal z miejsca 3×3, najlepszy ~210 cm (po ~10 dniach bez siłowni; vs ~220 cm 5.10), kolano brak danych.
+- 23.12 A (śr, przesunięte z wt 22.12; po ~10 dniach bez siłowni; prośba Kuby: normalnie, nie bardzo lekko → 2–3 serie RIR 3): energia 9, prawe kolano 0/10. Cały trening podany naraz (prośba Kuby). Rozgrzewka. Skok w dal z miejsca 3×3, najlepszy ~210 cm (po ~10 dniach bez siłowni; vs ~220 cm 5.10), kolano brak danych. Trap-bar 30 kg/str 3×5 („gotowy”), RIR 5.
 
 **Następna sesja:** B sob 26.12 (sekcja 4).
 
@@ -117,7 +117,7 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 | Dipy | masa ciała 3×8, RIR 5 (11.12) | 3×10–12 masa ciała (więcej powtórzeń zamiast obciążenia) |
 | Wiosło z podparciem | 22 kg 3×10 (13.12; RIR brak danych) | wg planu 20 kg 3×10; 22 kg, jeśli RIR ≥3 |
 | Unoszenie bokiem | 6 kg 2×12 (22.10) | 6 kg, cel 2×15, potem 7,5 kg |
-| Trap-bar (gryf 26,4 kg) | 32,5 kg/str 3×5, ~91,4 kg razem (7.11) | 35 kg/str 3×5, jeśli RIR ≥3 |
+| Trap-bar (gryf 26,4 kg) | 32,5 kg/str 3×5, ~91,4 kg razem (7.11) | 35 kg/str 3×5 (30 kg/str 3×5 RIR 5 23.12 → za lekko) |
 | Martwy klasyczny | 75 kg 2×5, RIR 5 (1.11) | 80 kg 3×5 |
 | Bułgarski | 12,5 kg 2×6/str (7.11); 12 kg 2×8 RIR 0 (24.10) | 12,5 kg 3×6, potem 3×8 |
 | Hip thrust Glute Drive | 25 kg/str 3×8, RIR 5 (15.10) | 30 kg/str |
