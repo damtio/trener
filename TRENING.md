@@ -98,7 +98,7 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 - 14.12 BJJ (zmęczenie po: brak danych).
 - 15.12 A i 18.12 B: brak zapisanych wyników (stan na 20.12).
 - 14–20.12: tylko 3× BJJ, bez siłowni (wg Kuby 23.12). A 22.12 nieodbyte.
-- 23.12 A (śr, przesunięte z wt 22.12; po ~10 dniach bez siłowni; prośba Kuby: normalnie, nie bardzo lekko → 2–3 serie RIR 3): energia 9, prawe kolano 0/10.
+- 23.12 A (śr, przesunięte z wt 22.12; po ~10 dniach bez siłowni; prośba Kuby: normalnie, nie bardzo lekko → 2–3 serie RIR 3): energia 9, prawe kolano 0/10. Cały trening podany naraz (prośba Kuby). Rozgrzewka. Skok w dal z miejsca 3×3, najlepszy ~210 cm (po ~10 dniach bez siłowni; vs ~220 cm 5.10), kolano brak danych.
 
 **Następna sesja:** B sob 26.12 (sekcja 4).
 
@@ -106,7 +106,7 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 
 | Ćwiczenie | Ostatnio | Następnym razem |
 |---|---|---|
-| Skok w dal | ~220 cm (5.10); ~230 cm wg telefonu, niepewne (20.10) | pobić, zmierzyć taśmą |
+| Skok w dal | ~210 cm (23.12, po 10 dniach bez siłowni); ~220 cm (5.10) | pobić, zmierzyć taśmą |
 | Skok na skrzynię | 75 cm 4×3, czysto, udo ok (7.11) | 75 cm 4×3 jeszcze raz, potem 90 cm |
 | Plyo pompki / pompki na ławce | 4×5 (10.10) | 4×5, niższa ławka lub podłoga |
 | Pompki | 12+10, RIR 3–4 | |
