@@ -97,8 +97,10 @@ Format: `- D.MM sesja (rotacja): energia, ból. Ćwiczenie sprzęt ciężar seri
 - 13.12 siłownia (niedziela, dodatkowa, poza planem; prowadzona w innym czacie, przepisana ze screenshotu 14.12): kolano 0/10, energia brak danych. Przysiad przedni sztanga 40 kg 4×5, RIR 5. Podciąganie masa ciała 4×5, RIR 3. Hantle skos 20 kg 3 serie (powt. i RIR brak danych). Wiosło hantlą 22 kg 3×10, RIR brak danych. RDL sztanga 60 kg 3×8, RIR 5. Pallof zrobiony. Copenhagen pominięty. Zmęczenie po: brak danych.
 - 14.12 BJJ (zmęczenie po: brak danych).
 - 15.12 A i 18.12 B: brak zapisanych wyników (stan na 20.12).
+- 14–20.12: tylko 3× BJJ, bez siłowni (wg Kuby 23.12). A 22.12 nieodbyte.
+- 23.12 A (śr, przesunięte z wt 22.12; po ~10 dniach bez siłowni; prośba Kuby: normalnie, nie bardzo lekko → 2–3 serie RIR 3): energia 9, prawe kolano 0/10.
 
-**Następna sesja:** A wt 22.12, 2 serie RIR 4 (sekcja 4).
+**Następna sesja:** B sob 26.12 (sekcja 4).
 
 ## 6. Punkty odniesienia (ostatni ciężar i cel na następny raz)
 
