@@ -89,6 +89,12 @@ Przegląd parasolowy w Sports Medicine (Poon i in. 2025: 20 metaanaliz, 180 bada
 
 **Wniosek dla Kuby:** nie suplement na siłę, raczej ciekawostka pod długie rundy na macie. Najtaniej przez jedzenie: burak, rukola, szpinak, seler naciowy kilka razy w tygodniu. Jeśli chcesz sprawdzić shot, bierz go 2–3 h przed BJJ przez kilka dni z rzędu i nie płucz wtedy ust antyseptykiem.
 
+## Aktualizacja 27.12.2026: wieczorne BJJ a sen
+
+Metaanaliza 23 badań (Stutz, Eiholzer, Spengler, Sports Medicine 2019, [PubMed](https://pubmed.ncbi.nlm.nih.gov/30374942/), [omówienie ETH Zurich](https://www.eurekalert.org/news-releases/617842)): wysiłek w ciągu 4 godzin przed snem nie pogarszał snu, a głębokiego snu było nawet minimalnie więcej (21,2% vs 19,9%). Wyjątek: intensywny wysiłek zakończony mniej niż godzinę przed snem wydłużał zasypianie, a tętno zostawało ponad 20 uderzeń powyżej spoczynkowego. Ten wyjątek opiera się na jednym badaniu, więc to sygnał, nie prawo.
+
+**Wniosek dla Kuby:** sparingi to intensywny wysiłek. Jeśli kończysz BJJ później niż godzinę przed snem, nic nie zmieniaj. Jeśli wracasz i od razu kładziesz się spać, daj sobie 60–90 minut: prysznic, kolacja z białkiem (patrz 13.12), przygaszone światło. Gdy po macie długo nie możesz zasnąć, to sygnał, żeby przesunąć sen, a nie odpuszczać trening.
+
 ## Przepisy
 
 ### Tofu scramble z ciecierzycą (śniadanie, ~40 g białka, wegańskie)
@@ -189,4 +195,10 @@ Puszka białej fasoli zmiksowana z czosnkiem, cytryną i oliwą. Na 2 kromki chl
 
 ### Barszcz czerwony z białą fasolą i tofu (na 2 porcje, ~32 g białka/porcja z kromką chleba z hummusem, wegański)
 1 l barszczu (domowego albo z dobrego zakwasu), puszka białej fasoli (odsączona), 300 g tofu naturalnego w kostce podsmażonego z majerankiem i czosnkiem, koperek. Do tego kromka żytniego z hummusem. Wersja na Wigilię, która nie kończy się na 10 g białka.
+
+### Seitanowe „schabowe” z kapustą zasmażaną (wegańskie, ~40 g białka, 20 min)
+150 g seitanu w plastrach rozbić lekko tłuczkiem, obtoczyć w mące, mleku sojowym z musztardą i bułce tartej z wędzoną papryką. Smażyć po 3 min z każdej strony. Podawać z kapustą kiszoną podsmażoną z cebulą i kminem oraz ziemniakami.
+
+### Krem z czerwonej soczewicy i ciecierzycy z tofu wędzonym (na 2 porcje, ~40 g białka/porcja, wegański)
+Cebula, czosnek i marchewka na oliwie, łyżeczka kuminu i słodkiej papryki. 160 g czerwonej soczewicy, puszka ciecierzycy (odsączona), 1 l bulionu, gotować 15 min i zmiksować, doprawić sokiem z cytryny. Na wierzch 200 g tofu wędzonego w kostce podsmażonego na chrupko i pestki dyni. Dobre na zimowy obiad po macie.
 
